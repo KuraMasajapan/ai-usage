@@ -1,8 +1,8 @@
 {
   "service": "Muse",
   "period": "weekly",
-  "used_percent": 6,
-  "remaining_percent": 94,
+  "used_percent": 7,
+  "remaining_percent": 93,
   "reset_at": "2026-12-11T13:30:00+09:00",
-  "updated_at": "2026-12-04T21:52:34+09:00"
+  "updated_at": "2026-12-04T22:52:53+09:00"
 }
