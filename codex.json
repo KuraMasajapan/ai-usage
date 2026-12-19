@@ -4,10 +4,10 @@
   "used_percent": 54,
   "remaining_percent": 46,
   "reset_at": "2026-12-23T05:50:37+09:00",
-  "updated_at": "2026-12-19T22:52:25+09:00",
+  "updated_at": "2026-12-19T23:52:22+09:00",
   "five_hour": {
     "used_percent": 0,
     "remaining_percent": 100,
-    "reset_at": "2026-12-20T03:52:24+09:00"
+    "reset_at": "2026-12-20T03:52:26+09:00"
   }
 }
