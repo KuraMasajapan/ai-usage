@@ -3,8 +3,8 @@
   "period": "weekly",
   "used_percent": 51,
   "remaining_percent": 49,
-  "reset_at": "2026-12-27T07:52:28+09:00",
-  "updated_at": "2026-12-21T18:52:19+09:00",
+  "reset_at": "2026-12-27T07:52:27+09:00",
+  "updated_at": "2026-12-21T19:52:27+09:00",
   "five_hour": {
     "used_percent": 1,
     "remaining_percent": 99,
