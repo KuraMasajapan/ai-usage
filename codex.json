@@ -1,13 +1,13 @@
 {
   "service": "Codex",
   "period": "weekly",
-  "used_percent": 8,
-  "remaining_percent": 92,
+  "used_percent": 10,
+  "remaining_percent": 90,
   "reset_at": "2027-01-05T08:52:28+09:00",
-  "updated_at": "2026-12-29T22:52:24+09:00",
+  "updated_at": "2026-12-29T23:52:25+09:00",
   "five_hour": {
-    "used_percent": 2,
-    "remaining_percent": 98,
-    "reset_at": "2026-12-30T01:52:22+09:00"
+    "used_percent": 18,
+    "remaining_percent": 82,
+    "reset_at": "2026-12-30T01:52:23+09:00"
   }
 }
