@@ -3,11 +3,11 @@
   "period": "weekly",
   "used_percent": 18,
   "remaining_percent": 82,
-  "reset_at": "2027-01-06T10:52:26+09:00",
-  "updated_at": "2026-12-31T08:52:20+09:00",
+  "reset_at": "2027-01-06T10:52:25+09:00",
+  "updated_at": "2026-12-31T09:52:19+09:00",
   "five_hour": {
-    "used_percent": 0,
-    "remaining_percent": 100,
-    "reset_at": "2026-12-31T11:52:20+09:00"
+    "used_percent": 1,
+    "remaining_percent": 99,
+    "reset_at": "2026-12-31T11:52:19+09:00"
   }
 }
